@@ -1,16 +1,42 @@
-# React + Vite
+# TaskFlow — Task Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive task management application built with React JS.
 
-Currently, two official plugins are available:
+## Screenshots
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Dashboard
+![Dashboard](pages/screenshots/dashboard.png)
 
-## React Compiler
+### My Tasks
+![My Tasks](pages/screenshots/my-tasks.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Add Task
+![Add Task](pages/screenshots/add-task.png)
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Dashboard with total, completed and pending task counts
+- Add new tasks with title, status and priority
+- Edit and delete tasks
+- Toggle task status between Pending and Completed
+- Set task priority to High, Medium or Low
+- Search tasks by title
+- Filter tasks by status
+- Data saved in browser localStorage
+- Responsive layout for mobile and desktop
+- About and Contact pages
+
+## Tech Stack
+
+- React JS
+- React Router DOM
+- Vite
+- CSS
+- localStorage
+
+
+## How to Run
+
+```bash
+npm install
+npm run dev
